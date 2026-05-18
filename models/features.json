@@ -1,0 +1,88 @@
+{
+  "feature_order": [
+    "age",
+    "height",
+    "weight",
+    "bmi",
+    "ap_hi",
+    "ap_lo",
+    "gender",
+    "cholesterol",
+    "gluc",
+    "smoke",
+    "alco",
+    "active"
+  ],
+  "numerical_features": [
+    "age",
+    "height",
+    "weight",
+    "bmi",
+    "ap_hi",
+    "ap_lo"
+  ],
+  "categorical_features": [
+    "gender",
+    "cholesterol",
+    "gluc",
+    "smoke",
+    "alco",
+    "active"
+  ],
+  "target": "cardio",
+  "encodings": {
+    "gender": {
+      "Female": 1,
+      "Male": 2
+    },
+    "cholesterol": {
+      "Normal": 1,
+      "Above Normal": 2,
+      "Well Above Normal": 3
+    },
+    "gluc": {
+      "Normal": 1,
+      "Above Normal": 2,
+      "Well Above Normal": 3
+    },
+    "smoke": {
+      "No": 0,
+      "Yes": 1
+    },
+    "alco": {
+      "No": 0,
+      "Yes": 1
+    },
+    "active": {
+      "Not Active": 0,
+      "Active": 1
+    }
+  },
+  "notes": {
+    "age": "Years (converted from days in raw dataset)",
+    "bmi": "kg/m^2, calculated from height (cm) and weight (kg)",
+    "ap_hi": "Systolic blood pressure (mmHg)",
+    "ap_lo": "Diastolic blood pressure (mmHg)"
+  },
+  "evaluation_metrics": {
+    "accuracy": 0.7327256689209056,
+    "precision": 0.751971672300016,
+    "recall": 0.6904093394414068,
+    "roc_auc": 0.800586203957772
+  },
+  "cleaning_stats": {
+    "initial_rows": 70000,
+    "duplicate_rows_removed": 674,
+    "outlier_rows_removed": 1310,
+    "final_rows": 68016,
+    "rows_removed_total": 1984
+  },
+  "reproducibility": {
+    "random_state": 42,
+    "test_size": 0.2,
+    "python_version": "3.14.3",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "sklearn_version": "1.8.0",
+    "xgboost_version": "3.2.0"
+  }
+}
